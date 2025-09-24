@@ -1,0 +1,406 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+body {
+    width: 100vw;
+    min-height: 100vh;
+    font-family: "Inter", sans-serif;
+}
+
+#container {
+    width: 100%;
+    padding: 1.8rem;
+}
+
+#nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+#nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+
+#nav ul li {
+    list-style: none;
+    font-size: .9rem;
+    cursor: pointer;
+    position: relative;
+    transition: all ease-in .4s;
+}
+
+#nav ul li:last-child {
+    height: 1rem;
+    display: none;
+}
+
+#nav ul li::after {
+    content: "";
+    position: absolute;
+    background: black;
+    height: 2px;
+    width: 0%;
+    right: 0;
+    bottom: 0px;
+    transition: all ease-in-out .4s;
+}
+
+#nav ul li:hover::after {
+    width: 100%;
+}
+
+#logo h1 {
+    font-weight: 300;
+    text-transform: uppercase;
+    cursor: pointer;
+}
+
+/* #home-page {
+    background: url(images/Banner.png) no-repeat;
+    background-size: contain;
+    background-position: center;
+    width: 100%;
+    height: 80vh;
+    position: relative;
+}
+
+#home-page img {
+    position: absolute;
+    right: 25%;
+    top: 5%;
+    height: 72vh;
+} */
+#landing-page {
+    width: 100%;
+    height: 72vh;
+    background: #F7F6F0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#landing-page img {
+    height: 70vh;
+}
+
+#landing-page img:nth-child(3) {
+    height: 24vh;
+}
+
+#season-collections,
+#best-seller {
+    width: 100%;
+    text-align: center;
+}
+
+.season-text {
+    padding: 3rem 0rem;
+    text-transform: capitalize;
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+#card {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.card-info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.card-info span {
+    margin: 1rem 0rem;
+    font-size: 1.5rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: .3rem;
+}
+
+.card-info input {
+    background: rgba(128, 128, 128, 0.57);
+    padding: .8rem 2.5rem;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: .05rem;
+}
+
+.best-seller-card span {
+    font-size: 1rem;
+    letter-spacing: normal;
+    text-transform: capitalize;
+    margin: .3rem 0;
+    font-weight: normal;
+
+}
+/* Large desktop  width 1200px*/
+@media (max-width: 1200px) {
+    #nav ul li {
+        display: none;
+    }
+
+    #nav ul li:nth-child(5) {
+        display: block;
+    }
+
+    #logo {
+        font-size: .8rem;
+        padding-right:2rem;
+    }
+
+    /* #home-page {
+        height: 75vh;
+    }
+
+    #home-page img {
+        height: 54vh;
+        top: 14%;
+    } */
+      #landing-page{
+         height:70vh;
+         width:98%;
+    }
+    #landing-page img{
+        height:65vh;
+    }
+    #landing-page img:nth-child(3){
+    height:22vh;
+}
+    
+    .season-text {
+        font-size: 2rem;
+        padding: 2rem;
+
+    }
+
+    #card {
+        flex-direction: column;
+    }
+
+    .card-info input {
+        margin-bottom: 2rem;
+    }
+
+    .best-seller-card span:last-child {
+        margin-bottom: 2rem;
+
+    }
+}
+
+/* laptop width 992px */
+@media (max-width:992px) {
+    #nav ul {
+        gap: 20px;
+    }
+
+    #nav ul li {
+        display: none;
+    }
+
+    #nav ul li:nth-child(5) {
+        display: block;
+    }
+
+    #logo {
+        font-size: .8rem;
+    }
+
+    /* #home-page {
+        height: 60vh;
+    }
+
+    #home-page img {
+        height: 43vh;
+        top: 14%;
+    } */
+  #landing-page{
+         height:65vh;
+    }
+    #landing-page img{
+        height:60vh;
+    }
+    #landing-page img:nth-child(3){
+    height:18vh;
+}
+    
+    .season-text {
+        font-size: 1.5rem;
+        padding: 1rem;
+    }
+
+    #card {
+        flex-direction: column;
+    }
+
+    .card-info input {
+        margin-bottom: 2rem;
+    }
+
+    .best-seller-card span:last-child {
+        margin-bottom: 1rem;
+
+    }
+
+}
+
+/* tablet width 768px */
+@media (max-width:768px) {
+    #container {
+        padding: 1.8rem;
+
+    }
+
+    #nav ul li {
+        display: none;
+    }
+
+    #nav ul li:nth-child(5) {
+        display: block;
+    }
+
+    #logo h1 {
+        font-size: 1rem;
+        padding-right: 2rem;
+    }
+
+    /* #home-page {
+        background: url(images/Banner.png) no-repeat;
+        background-size: contain;
+        background-position: center;
+        width: 100%;
+        height: 50vh;
+        position: relative;
+    }
+
+    #home-page img {
+        position: absolute;
+        right: 25%;
+        top: 16%;
+        height: 34vh;
+    } */
+       #landing-page{
+         height:60vh;
+    }
+    #landing-page img{
+        height:55vh;
+    }
+    #landing-page img:nth-child(3){
+    height:14vh;
+}
+    
+
+    .season-text h1 {
+        font-size: 2.5rem;
+        padding: 0rem;
+    }
+
+    .card-info input {
+        margin-bottom: 1rem;
+    }
+
+    .best-seller-card {
+        margin-bottom: 1rem;
+    }
+}
+
+/* small phone width 480px */
+@media (max-width:480px) {
+    #container {
+        padding: 1rem;
+    }
+
+    #nav {
+        width: 100vw;
+    }
+
+    #nav ul li {
+        display: none;
+    }
+
+    #nav ul li:last-child {
+        display: block;
+    }
+
+    #logo h1 {
+        font-size: 1rem;
+        padding-right: 2rem;
+    }
+
+    /* #home-page {
+        background: url(images/Banner.png) no-repeat;
+        background-size: contain;
+        background-position: center;
+        width: 100%;
+        height: 30vh;
+        position: relative;
+    }
+
+    #home-page img {
+        position: absolute;
+        right: 25%;
+        top: 16%;
+        height: 20.5vh;
+    } */
+    #landing-page {
+        height: 55vh;
+    }
+
+    #landing-page img {
+        height: 50vh;
+    }
+
+    #landing-page img:nth-child(3) {
+        height: 10vh;
+    }
+
+    .season-text {
+        padding: 2rem 0;
+        font-size: 1rem;
+
+    }
+
+    #card {
+        flex-direction: column;
+    }
+
+    .card-info {
+        padding: .5rem 0rem;
+    }
+
+    .card-info span {
+        font-size: .8rem;
+    }
+
+    .card-info input {
+        padding: .5rem 1.5rem;
+        font-size: .7rem;
+    }
+
+    .card-info {
+        margin-bottom: 0rem;
+    }
+
+
+}
